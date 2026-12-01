@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.20)
+project(dag_core LANGUAGES CXX)
+
+add_library(dag_core SHARED dag_core.cpp)
+target_compile_features(dag_core PRIVATE cxx_std_17)
+set_target_properties(dag_core PROPERTIES CXX_EXTENSIONS OFF)
+if(MSVC)
+    target_compile_options(dag_core PRIVATE /W4 /permissive- /EHsc)
+    set_property(TARGET dag_core PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+else()
+    target_compile_options(dag_core PRIVATE -Wall -Wextra -Wpedantic)
+endif()
