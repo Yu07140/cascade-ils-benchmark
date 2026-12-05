@@ -1,0 +1,11 @@
+{
+  "blocks": 3600,
+  "calls": 36000,
+  "statuses": {
+    "ok": 35970,
+    "hard_timeout": 30
+  },
+  "replay_passed": 36000,
+  "journal_sha256": "2c48f1f6a392faad149d2705d50974675cd8c3c2f2efc2cde460593cf02422fa",
+  "elapsed_seconds": 11949.979571200187
+}

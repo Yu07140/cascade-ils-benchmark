@@ -1,0 +1,62 @@
+{
+  "source_protocol_sha256": "78d9363098c56f8050cfc4d1c70a6be8acae8f35b39b57f41a5c3f40a3cf7a45",
+  "dll_sha256": "904c3bff322c96adf3c72e01249543984246c8a166ce5ed75e9c7fb89ef3af80",
+  "q": [
+    4,
+    16,
+    32
+  ],
+  "ccr": [
+    0.5,
+    5.0
+  ],
+  "budgets": [
+    100,
+    500
+  ],
+  "arms": [
+    "v6-CascadeILS",
+    "v6-OrderLocalILS",
+    "Matched-ILS",
+    "HGA-Ph2",
+    "BRKGA-EFT-LS"
+  ],
+  "sample_seed": 76312026,
+  "sample": [
+    "synthetic-fan_in_out-150-3",
+    "synthetic-fan_in_out-50-3",
+    "synthetic-fork_join-50-3",
+    "synthetic-random_forward-50-3",
+    "synthetic-series_parallel-50-2",
+    "synthetic-fork_join-150-3",
+    "synthetic-fan_in_out-50-2",
+    "synthetic-sparse_layered-50-2",
+    "synthetic-random_forward-150-3",
+    "synthetic-dense_layered-50-2",
+    "synthetic-fan_in_out-800-3",
+    "synthetic-fan_in_out-800-2",
+    "synthetic-dense_layered-400-3",
+    "synthetic-sparse_layered-150-3",
+    "synthetic-random_forward-400-2",
+    "synthetic-fan_in_out-400-3",
+    "synthetic-dense_layered-800-2",
+    "synthetic-fork_join-400-2",
+    "synthetic-series_parallel-150-3",
+    "synthetic-dense_layered-800-3",
+    "synthetic-series_parallel-800-2",
+    "synthetic-sparse_layered-1200-3",
+    "synthetic-random_forward-800-2",
+    "synthetic-fork_join-1200-3",
+    "synthetic-sparse_layered-800-3",
+    "synthetic-fan_in_out-1200-2",
+    "synthetic-dense_layered-1200-3",
+    "synthetic-fork_join-1200-2",
+    "synthetic-fan_in_out-1200-3",
+    "synthetic-fork_join-800-2"
+  ],
+  "bootstrap": {
+    "seed": 7318020261129,
+    "draws": 10000,
+    "resampling": "paired topology blocks"
+  }
+}

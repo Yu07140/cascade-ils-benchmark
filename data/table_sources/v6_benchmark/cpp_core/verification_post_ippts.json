@@ -1,0 +1,885 @@
+{
+  "seed": 62021129,
+  "graphs": [
+    "real-rasflow-6a6b633f808c6637",
+    "real-epigenomics-c891ef34fe298ffe",
+    "real-rnaseq-590cd4745ded0cf4",
+    "real-cycles-7dece234a354f477",
+    "real-1000genome-645d6c65eae8c4d4",
+    "real-chipseq-4fe19d66593d5802",
+    "real-epigenomics-1b02bc778021ab29",
+    "real-blast-c19b691b92a99108",
+    "real-soykb-c128cafb0daaf96f",
+    "real-epigenomics-c4fd8f59fdd0e88a",
+    "real-sarek-b1c91421835db7db",
+    "real-bwa-bee914283b3d2409",
+    "real-seismology-7da7512e0f851b67",
+    "real-seismology-d011ccaa452a3e38",
+    "real-cycles-8ca641cd37443c09",
+    "real-sarek-a110074402fa22b6",
+    "real-cycles-7ae1a39e54ae7297",
+    "synthetic-dense_layered-50-0",
+    "synthetic-sparse_layered-1200-3",
+    "synthetic-sparse_layered-50-0",
+    "synthetic-dense_layered-50-3",
+    "synthetic-fan_in_out-50-2",
+    "synthetic-fan_in_out-150-0",
+    "synthetic-fan_in_out-150-3",
+    "synthetic-sparse_layered-150-2",
+    "synthetic-series_parallel-400-1",
+    "synthetic-fan_in_out-400-2",
+    "synthetic-random_forward-400-1",
+    "synthetic-fan_in_out-800-2",
+    "synthetic-fan_in_out-800-3",
+    "synthetic-random_forward-800-0",
+    "synthetic-dense_layered-1200-1",
+    "synthetic-sparse_layered-1200-1",
+    "synthetic-fan_in_out-1200-2"
+  ],
+  "counts": {
+    "eft_full": 204,
+    "audited": 1474,
+    "fixed_full": 204,
+    "order_eft": 204,
+    "order_fixed": 204,
+    "order_eft_bound": 204,
+    "pruned": 770,
+    "order_fixed_bound": 204,
+    "assign_local": 204,
+    "assign_local_bound": 204,
+    "pin_cascade_bound": 204,
+    "pin_cascade": 204,
+    "real_relative": 136,
+    "heft_reverse_encoding": 68,
+    "deadline_eft": 68,
+    "deadline_order": 68,
+    "deadline_assign": 68
+  },
+  "harness_arms": [
+    "HEFT",
+    "PEFT",
+    "IPPTS",
+    "Matched-ILS"
+  ],
+  "boundary_cases": 12,
+  "differing_outputs": 0,
+  "benchmark": [
+    {
+      "tasks": 150,
+      "family": "sparse_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 901.92,
+        "cpp_us": 25.48,
+        "speedup": 35.39717425431711,
+        "python_per_s": 1108.7457867660103,
+        "cpp_per_s": 39246.46781789639
+      },
+      "full_fixed": {
+        "python_us": 133.61,
+        "cpp_us": 18.0,
+        "speedup": 7.422777777777778,
+        "python_per_s": 7484.46972531996,
+        "cpp_per_s": 55555.555555555555
+      },
+      "order_candidate": {
+        "python_us": 443.45,
+        "cpp_us": 17.76,
+        "speedup": 24.969031531531527,
+        "python_per_s": 2255.0456646747098,
+        "cpp_per_s": 56306.3063063063
+      },
+      "assignment_candidate": {
+        "python_us": 55.62,
+        "cpp_us": 11.6,
+        "speedup": 4.794827586206896,
+        "python_per_s": 17979.144192736425,
+        "cpp_per_s": 86206.89655172414
+      }
+    },
+    {
+      "tasks": 150,
+      "family": "sparse_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 960.4,
+        "cpp_us": 26.32,
+        "speedup": 36.48936170212766,
+        "python_per_s": 1041.2328196584756,
+        "cpp_per_s": 37993.92097264437
+      },
+      "full_fixed": {
+        "python_us": 143.84,
+        "cpp_us": 18.91,
+        "speedup": 7.606557377049181,
+        "python_per_s": 6952.169076751947,
+        "cpp_per_s": 52882.07297726071
+      },
+      "order_candidate": {
+        "python_us": 455.7,
+        "cpp_us": 19.23,
+        "speedup": 23.697347893915754,
+        "python_per_s": 2194.426157559798,
+        "cpp_per_s": 52002.08008320333
+      },
+      "assignment_candidate": {
+        "python_us": 54.7,
+        "cpp_us": 11.67,
+        "speedup": 4.687232219365896,
+        "python_per_s": 18281.535648994515,
+        "cpp_per_s": 85689.8029134533
+      }
+    },
+    {
+      "tasks": 150,
+      "family": "dense_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 1781.39,
+        "cpp_us": 29.29,
+        "speedup": 60.81905087060431,
+        "python_per_s": 561.3593878937235,
+        "cpp_per_s": 34141.34516899966
+      },
+      "full_fixed": {
+        "python_us": 263.28,
+        "cpp_us": 20.02,
+        "speedup": 13.15084915084915,
+        "python_per_s": 3798.2376177453666,
+        "cpp_per_s": 49950.04995004995
+      },
+      "order_candidate": {
+        "python_us": 693.33,
+        "cpp_us": 24.1,
+        "speedup": 28.76887966804979,
+        "python_per_s": 1442.3146265126275,
+        "cpp_per_s": 41493.775933609955
+      },
+      "assignment_candidate": {
+        "python_us": 98.25,
+        "cpp_us": 12.6,
+        "speedup": 7.7976190476190474,
+        "python_per_s": 10178.117048346056,
+        "cpp_per_s": 79365.07936507936
+      }
+    },
+    {
+      "tasks": 150,
+      "family": "dense_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 1734.34,
+        "cpp_us": 30.05,
+        "speedup": 57.715141430948414,
+        "python_per_s": 576.5882122305892,
+        "cpp_per_s": 33277.87021630615
+      },
+      "full_fixed": {
+        "python_us": 339.87,
+        "cpp_us": 27.63,
+        "speedup": 12.300760043431055,
+        "python_per_s": 2942.3014682084327,
+        "cpp_per_s": 36192.54433586681
+      },
+      "order_candidate": {
+        "python_us": 709.81,
+        "cpp_us": 23.44,
+        "speedup": 30.28199658703071,
+        "python_per_s": 1408.827714458799,
+        "cpp_per_s": 42662.11604095563
+      },
+      "assignment_candidate": {
+        "python_us": 102.21,
+        "cpp_us": 13.52,
+        "speedup": 7.55991124260355,
+        "python_per_s": 9783.778495254868,
+        "cpp_per_s": 73964.49704142012
+      }
+    },
+    {
+      "tasks": 150,
+      "family": "random_forward",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 1302.05,
+        "cpp_us": 31.81,
+        "speedup": 40.93209682489783,
+        "python_per_s": 768.0196613033294,
+        "cpp_per_s": 31436.655139893115
+      },
+      "full_fixed": {
+        "python_us": 157.91,
+        "cpp_us": 18.23,
+        "speedup": 8.662095447065276,
+        "python_per_s": 6332.721170286873,
+        "cpp_per_s": 54854.63521667581
+      },
+      "order_candidate": {
+        "python_us": 651.0,
+        "cpp_us": 23.77,
+        "speedup": 27.387463188893562,
+        "python_per_s": 1536.0983102918588,
+        "cpp_per_s": 42069.835927639884
+      },
+      "assignment_candidate": {
+        "python_us": 68.96,
+        "cpp_us": 13.3,
+        "speedup": 5.184962406015037,
+        "python_per_s": 14501.160092807426,
+        "cpp_per_s": 75187.96992481203
+      }
+    },
+    {
+      "tasks": 150,
+      "family": "random_forward",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 1218.19,
+        "cpp_us": 25.47,
+        "speedup": 47.82842559874362,
+        "python_per_s": 820.8900089477011,
+        "cpp_per_s": 39261.876717707106
+      },
+      "full_fixed": {
+        "python_us": 161.16,
+        "cpp_us": 18.39,
+        "speedup": 8.763458401305057,
+        "python_per_s": 6205.013651030033,
+        "cpp_per_s": 54377.3790103317
+      },
+      "order_candidate": {
+        "python_us": 603.11,
+        "cpp_us": 25.29,
+        "speedup": 23.847765915381576,
+        "python_per_s": 1658.0723251148215,
+        "cpp_per_s": 39541.320680110715
+      },
+      "assignment_candidate": {
+        "python_us": 67.78,
+        "cpp_us": 12.19,
+        "speedup": 5.560295324036096,
+        "python_per_s": 14753.614635585718,
+        "cpp_per_s": 82034.45447087777
+      }
+    },
+    {
+      "tasks": 400,
+      "family": "sparse_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 2563.13,
+        "cpp_us": 58.65,
+        "speedup": 43.70213128729753,
+        "python_per_s": 390.1479831300012,
+        "cpp_per_s": 17050.298380221655
+      },
+      "full_fixed": {
+        "python_us": 363.16,
+        "cpp_us": 39.82,
+        "speedup": 9.120040180813662,
+        "python_per_s": 2753.6072254653595,
+        "cpp_per_s": 25113.008538422902
+      },
+      "order_candidate": {
+        "python_us": 1202.35,
+        "cpp_us": 44.49,
+        "speedup": 27.02517419644864,
+        "python_per_s": 831.7045785337049,
+        "cpp_per_s": 22476.96111485727
+      },
+      "assignment_candidate": {
+        "python_us": 151.06,
+        "cpp_us": 20.75,
+        "speedup": 7.28,
+        "python_per_s": 6619.886137958427,
+        "cpp_per_s": 48192.77108433735
+      }
+    },
+    {
+      "tasks": 400,
+      "family": "sparse_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 2470.0,
+        "cpp_us": 58.88,
+        "speedup": 41.94972826086956,
+        "python_per_s": 404.8582995951417,
+        "cpp_per_s": 16983.695652173912
+      },
+      "full_fixed": {
+        "python_us": 387.71,
+        "cpp_us": 38.96,
+        "speedup": 9.951488706365502,
+        "python_per_s": 2579.2473756157956,
+        "cpp_per_s": 25667.351129363447
+      },
+      "order_candidate": {
+        "python_us": 1172.7,
+        "cpp_us": 48.11,
+        "speedup": 24.375389731864477,
+        "python_per_s": 852.7330092947898,
+        "cpp_per_s": 20785.699438786116
+      },
+      "assignment_candidate": {
+        "python_us": 165.2,
+        "cpp_us": 21.93,
+        "speedup": 7.533059735522116,
+        "python_per_s": 6053.268765133173,
+        "cpp_per_s": 45599.635202918376
+      }
+    },
+    {
+      "tasks": 400,
+      "family": "dense_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 7155.09,
+        "cpp_us": 95.23,
+        "speedup": 75.13483146067415,
+        "python_per_s": 139.76064591780118,
+        "cpp_per_s": 10500.89257586895
+      },
+      "full_fixed": {
+        "python_us": 1036.73,
+        "cpp_us": 51.07,
+        "speedup": 20.3001762287057,
+        "python_per_s": 964.571296287365,
+        "cpp_per_s": 19580.96729978461
+      },
+      "order_candidate": {
+        "python_us": 2696.43,
+        "cpp_us": 68.97,
+        "speedup": 39.0956937799043,
+        "python_per_s": 370.8607306698116,
+        "cpp_per_s": 14499.057561258518
+      },
+      "assignment_candidate": {
+        "python_us": 430.96,
+        "cpp_us": 29.81,
+        "speedup": 14.45689365984569,
+        "python_per_s": 2320.4009652868017,
+        "cpp_per_s": 33545.79000335458
+      }
+    },
+    {
+      "tasks": 400,
+      "family": "dense_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 7272.0,
+        "cpp_us": 96.23,
+        "speedup": 75.56894939208146,
+        "python_per_s": 137.5137513751375,
+        "cpp_per_s": 10391.76971838304
+      },
+      "full_fixed": {
+        "python_us": 1043.91,
+        "cpp_us": 51.38,
+        "speedup": 20.317438692098094,
+        "python_per_s": 957.9369869050013,
+        "cpp_per_s": 19462.82600233554
+      },
+      "order_candidate": {
+        "python_us": 2567.17,
+        "cpp_us": 71.23,
+        "speedup": 36.04057279236277,
+        "python_per_s": 389.5340004752315,
+        "cpp_per_s": 14039.028499227852
+      },
+      "assignment_candidate": {
+        "python_us": 407.62,
+        "cpp_us": 30.07,
+        "speedup": 13.555703358829398,
+        "python_per_s": 2453.265296109121,
+        "cpp_per_s": 33255.73661456601
+      }
+    },
+    {
+      "tasks": 400,
+      "family": "random_forward",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 6056.3,
+        "cpp_us": 110.31,
+        "speedup": 54.90254736651256,
+        "python_per_s": 165.1173158529135,
+        "cpp_per_s": 9065.361254645997
+      },
+      "full_fixed": {
+        "python_us": 835.68,
+        "cpp_us": 49.99,
+        "speedup": 16.716943388677734,
+        "python_per_s": 1196.6302891058779,
+        "cpp_per_s": 20004.000800160033
+      },
+      "order_candidate": {
+        "python_us": 3532.7,
+        "cpp_us": 74.27,
+        "speedup": 47.56563888514878,
+        "python_per_s": 283.06960681631614,
+        "cpp_per_s": 13464.386697185944
+      },
+      "assignment_candidate": {
+        "python_us": 386.47,
+        "cpp_us": 26.82,
+        "speedup": 14.409768829231917,
+        "python_per_s": 2587.5229642663076,
+        "cpp_per_s": 37285.60775540641
+      }
+    },
+    {
+      "tasks": 400,
+      "family": "random_forward",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 6133.24,
+        "cpp_us": 110.59,
+        "speedup": 55.45926394791572,
+        "python_per_s": 163.0459593950343,
+        "cpp_per_s": 9042.408897730355
+      },
+      "full_fixed": {
+        "python_us": 761.41,
+        "cpp_us": 45.59,
+        "speedup": 16.701250274182932,
+        "python_per_s": 1313.3528585124966,
+        "cpp_per_s": 21934.63478833077
+      },
+      "order_candidate": {
+        "python_us": 3551.53,
+        "cpp_us": 75.06,
+        "speedup": 47.31588062883027,
+        "python_per_s": 281.5687886629143,
+        "cpp_per_s": 13322.67519317879
+      },
+      "assignment_candidate": {
+        "python_us": 391.4,
+        "cpp_us": 29.29,
+        "speedup": 13.362922499146466,
+        "python_per_s": 2554.9310168625448,
+        "cpp_per_s": 34141.34516899966
+      }
+    },
+    {
+      "tasks": 800,
+      "family": "sparse_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 5606.69,
+        "cpp_us": 118.29,
+        "speedup": 47.397835827204325,
+        "python_per_s": 178.35835403776562,
+        "cpp_per_s": 8453.7999830924
+      },
+      "full_fixed": {
+        "python_us": 867.7,
+        "cpp_us": 74.85,
+        "speedup": 11.592518370073481,
+        "python_per_s": 1152.4720525527255,
+        "cpp_per_s": 13360.053440213762
+      },
+      "order_candidate": {
+        "python_us": 2448.62,
+        "cpp_us": 85.21,
+        "speedup": 28.736298556507453,
+        "python_per_s": 408.3932990827487,
+        "cpp_per_s": 11735.711770918908
+      },
+      "assignment_candidate": {
+        "python_us": 323.43,
+        "cpp_us": 37.57,
+        "speedup": 8.608730369976044,
+        "python_per_s": 3091.859134897814,
+        "cpp_per_s": 26616.98163428267
+      }
+    },
+    {
+      "tasks": 800,
+      "family": "sparse_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 5269.1,
+        "cpp_us": 112.7,
+        "speedup": 46.75332741792369,
+        "python_per_s": 189.7857319086751,
+        "cpp_per_s": 8873.114463176575
+      },
+      "full_fixed": {
+        "python_us": 845.0,
+        "cpp_us": 78.49,
+        "speedup": 10.765702637278634,
+        "python_per_s": 1183.4319526627219,
+        "cpp_per_s": 12740.47649382087
+      },
+      "order_candidate": {
+        "python_us": 2516.29,
+        "cpp_us": 87.14,
+        "speedup": 28.87640578379619,
+        "python_per_s": 397.41047335561484,
+        "cpp_per_s": 11475.786091347258
+      },
+      "assignment_candidate": {
+        "python_us": 361.12,
+        "cpp_us": 38.61,
+        "speedup": 9.353017353017353,
+        "python_per_s": 2769.162605228179,
+        "cpp_per_s": 25900.0259000259
+      }
+    },
+    {
+      "tasks": 800,
+      "family": "dense_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 13741.06,
+        "cpp_us": 215.14,
+        "speedup": 63.87031700288185,
+        "python_per_s": 72.77458944215367,
+        "cpp_per_s": 4648.136097424933
+      },
+      "full_fixed": {
+        "python_us": 2354.53,
+        "cpp_us": 96.49,
+        "speedup": 24.401803295678313,
+        "python_per_s": 424.71321240332463,
+        "cpp_per_s": 10363.76826614157
+      },
+      "order_candidate": {
+        "python_us": 5327.04,
+        "cpp_us": 142.25,
+        "speedup": 37.44843585237258,
+        "python_per_s": 187.72151138343244,
+        "cpp_per_s": 7029.8769771529
+      },
+      "assignment_candidate": {
+        "python_us": 895.63,
+        "cpp_us": 57.05,
+        "speedup": 15.699035933391762,
+        "python_per_s": 1116.5324966783157,
+        "cpp_per_s": 17528.483786152497
+      }
+    },
+    {
+      "tasks": 800,
+      "family": "dense_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 13664.47,
+        "cpp_us": 217.35,
+        "speedup": 62.868507016333105,
+        "python_per_s": 73.18249445459648,
+        "cpp_per_s": 4600.8741660915575
+      },
+      "full_fixed": {
+        "python_us": 2202.62,
+        "cpp_us": 99.2,
+        "speedup": 22.20383064516129,
+        "python_per_s": 454.0047761302449,
+        "cpp_per_s": 10080.645161290322
+      },
+      "order_candidate": {
+        "python_us": 5400.71,
+        "cpp_us": 144.44,
+        "speedup": 37.390681251730825,
+        "python_per_s": 185.1608399636344,
+        "cpp_per_s": 6923.289947382997
+      },
+      "assignment_candidate": {
+        "python_us": 1551.31,
+        "cpp_us": 58.42,
+        "speedup": 26.55443341321465,
+        "python_per_s": 644.6164854219982,
+        "cpp_per_s": 17117.425539198903
+      }
+    },
+    {
+      "tasks": 800,
+      "family": "random_forward",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 21072.19,
+        "cpp_us": 295.76,
+        "speedup": 71.24759940492291,
+        "python_per_s": 47.45591227110234,
+        "cpp_per_s": 3381.119826886665
+      },
+      "full_fixed": {
+        "python_us": 2616.39,
+        "cpp_us": 103.92,
+        "speedup": 25.176963048498845,
+        "python_per_s": 382.2060166871147,
+        "cpp_per_s": 9622.786759045419
+      },
+      "order_candidate": {
+        "python_us": 12808.41,
+        "cpp_us": 180.49,
+        "speedup": 70.96465178126212,
+        "python_per_s": 78.07370313723561,
+        "cpp_per_s": 5540.473156407557
+      },
+      "assignment_candidate": {
+        "python_us": 1478.69,
+        "cpp_us": 60.01,
+        "speedup": 24.64072654557574,
+        "python_per_s": 676.2742697928571,
+        "cpp_per_s": 16663.889351774706
+      }
+    },
+    {
+      "tasks": 800,
+      "family": "random_forward",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 21011.03,
+        "cpp_us": 281.35,
+        "speedup": 74.67933179314021,
+        "python_per_s": 47.59404941119022,
+        "cpp_per_s": 3554.2918073573837
+      },
+      "full_fixed": {
+        "python_us": 2740.32,
+        "cpp_us": 109.31,
+        "speedup": 25.069252584393013,
+        "python_per_s": 364.920885152099,
+        "cpp_per_s": 9148.293843198244
+      },
+      "order_candidate": {
+        "python_us": 12490.65,
+        "cpp_us": 182.69,
+        "speedup": 68.3707373145766,
+        "python_per_s": 80.05988479382579,
+        "cpp_per_s": 5473.753352673929
+      },
+      "assignment_candidate": {
+        "python_us": 1485.84,
+        "cpp_us": 55.01,
+        "speedup": 27.010361752408652,
+        "python_per_s": 673.0199752328649,
+        "cpp_per_s": 18178.512997636793
+      }
+    },
+    {
+      "tasks": 1200,
+      "family": "sparse_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 8551.25,
+        "cpp_us": 183.2,
+        "speedup": 46.677128820960704,
+        "python_per_s": 116.94196754860401,
+        "cpp_per_s": 5458.515283842795
+      },
+      "full_fixed": {
+        "python_us": 1358.8,
+        "cpp_us": 114.52,
+        "speedup": 11.865176388403773,
+        "python_per_s": 735.9434795407712,
+        "cpp_per_s": 8732.099196646874
+      },
+      "order_candidate": {
+        "python_us": 4072.69,
+        "cpp_us": 134.01,
+        "speedup": 30.39094097455414,
+        "python_per_s": 245.5379613965217,
+        "cpp_per_s": 7462.129691814044
+      },
+      "assignment_candidate": {
+        "python_us": 508.54,
+        "cpp_us": 56.59,
+        "speedup": 8.986393355716558,
+        "python_per_s": 1966.4136547764188,
+        "cpp_per_s": 17670.966601873122
+      }
+    },
+    {
+      "tasks": 1200,
+      "family": "sparse_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 9005.22,
+        "cpp_us": 181.86,
+        "speedup": 49.51732101616627,
+        "python_per_s": 111.0467040227779,
+        "cpp_per_s": 5498.735290883096
+      },
+      "full_fixed": {
+        "python_us": 1387.61,
+        "cpp_us": 114.85,
+        "speedup": 12.081932956029604,
+        "python_per_s": 720.6635870309382,
+        "cpp_per_s": 8707.0091423596
+      },
+      "order_candidate": {
+        "python_us": 3938.07,
+        "cpp_us": 143.42,
+        "speedup": 27.458304281132342,
+        "python_per_s": 253.93149436145114,
+        "cpp_per_s": 6972.528238739367
+      },
+      "assignment_candidate": {
+        "python_us": 519.29,
+        "cpp_us": 54.22,
+        "speedup": 9.577462191073405,
+        "python_per_s": 1925.7062527682028,
+        "cpp_per_s": 18443.378827001106
+      }
+    },
+    {
+      "tasks": 1200,
+      "family": "dense_layered",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 18364.05,
+        "cpp_us": 295.8,
+        "speedup": 62.082657200811354,
+        "python_per_s": 54.454218976750774,
+        "cpp_per_s": 3380.6626098715346
+      },
+      "full_fixed": {
+        "python_us": 5367.31,
+        "cpp_us": 145.34,
+        "speedup": 36.92933810375671,
+        "python_per_s": 186.31306930287238,
+        "cpp_per_s": 6880.418329434429
+      },
+      "order_candidate": {
+        "python_us": 7397.17,
+        "cpp_us": 200.48,
+        "speedup": 36.89729648842778,
+        "python_per_s": 135.18683496526373,
+        "cpp_per_s": 4988.028731045491
+      },
+      "assignment_candidate": {
+        "python_us": 1758.8,
+        "cpp_us": 92.73,
+        "speedup": 18.966893130594197,
+        "python_per_s": 568.5694791903571,
+        "cpp_per_s": 10783.996549121104
+      }
+    },
+    {
+      "tasks": 1200,
+      "family": "dense_layered",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 18500.9,
+        "cpp_us": 300.18,
+        "speedup": 61.63268705443401,
+        "python_per_s": 54.05142452529336,
+        "cpp_per_s": 3331.334532613765
+      },
+      "full_fixed": {
+        "python_us": 4612.35,
+        "cpp_us": 142.09,
+        "speedup": 32.46076430431417,
+        "python_per_s": 216.8092187279803,
+        "cpp_per_s": 7037.792948131466
+      },
+      "order_candidate": {
+        "python_us": 7255.84,
+        "cpp_us": 199.8,
+        "speedup": 36.315515515515514,
+        "python_per_s": 137.82001808198638,
+        "cpp_per_s": 5005.005005005005
+      },
+      "assignment_candidate": {
+        "python_us": 2577.14,
+        "cpp_us": 80.5,
+        "speedup": 32.01416149068323,
+        "python_per_s": 388.0270377239886,
+        "cpp_per_s": 12422.360248447205
+      }
+    },
+    {
+      "tasks": 1200,
+      "family": "random_forward",
+      "mode": "scalar_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 30640.53,
+        "cpp_us": 507.94,
+        "speedup": 60.32312871599007,
+        "python_per_s": 32.63651118306374,
+        "cpp_per_s": 1968.7364649368035
+      },
+      "full_fixed": {
+        "python_us": 4730.44,
+        "cpp_us": 170.8,
+        "speedup": 27.695784543325523,
+        "python_per_s": 211.39682566526582,
+        "cpp_per_s": 5854.80093676815
+      },
+      "order_candidate": {
+        "python_us": 17514.94,
+        "cpp_us": 316.08,
+        "speedup": 55.41299670969375,
+        "python_per_s": 57.094115081182125,
+        "cpp_per_s": 3163.7560111364214
+      },
+      "assignment_candidate": {
+        "python_us": 2426.79,
+        "cpp_us": 94.71,
+        "speedup": 25.623376623376625,
+        "python_per_s": 412.066969123822,
+        "cpp_per_s": 10558.547143912998
+      }
+    },
+    {
+      "tasks": 1200,
+      "family": "random_forward",
+      "mode": "matrix_comm",
+      "processors": 8,
+      "full_eft": {
+        "python_us": 30109.63,
+        "cpp_us": 489.83,
+        "speedup": 61.469550660433214,
+        "python_per_s": 33.21196573986462,
+        "cpp_per_s": 2041.5246105791805
+      },
+      "full_fixed": {
+        "python_us": 4742.3,
+        "cpp_us": 168.31,
+        "speedup": 28.175984789970887,
+        "python_per_s": 210.86814414946332,
+        "cpp_per_s": 5941.417622244668
+      },
+      "order_candidate": {
+        "python_us": 16984.64,
+        "cpp_us": 284.19,
+        "speedup": 59.765086737745875,
+        "python_per_s": 58.87672626561411,
+        "cpp_per_s": 3518.772652098948
+      },
+      "assignment_candidate": {
+        "python_us": 2061.71,
+        "cpp_us": 92.89,
+        "speedup": 22.19517709118312,
+        "python_per_s": 485.0342676710109,
+        "cpp_per_s": 10765.421466250404
+      }
+    }
+  ],
+  "wall_seconds": 53.4993866
+}

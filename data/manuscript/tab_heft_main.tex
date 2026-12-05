@@ -1,0 +1,26 @@
+\begin{table*}[!tp]
+\centering
+\caption{Search results from HEFT. Each entry gives the mean rank followed by the mean reduction in makespan (\%). Ties receive their average rank. Parentheses give the number of inputs. Bold marks the best value in each column.}
+\label{tab:heft}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Scalar development (360)} & \multicolumn{2}{c}{Scalar held-out (120)} & \multicolumn{2}{c}{Matrix (pooled) (240)} \\
+Arm & 100 ms & 500 ms & 100 ms & 500 ms & 100 ms & 500 ms \\
+\midrule
+CascadeILS & \textbf{3.01} / \textbf{6.888} & \textbf{2.73} / \textbf{8.365} & \textbf{2.91} / \textbf{5.956} & \textbf{2.62} / \textbf{7.336} & \textbf{2.91} / \textbf{7.558} & \textbf{2.55} / \textbf{9.075} \\
+OrderLocalILS & 4.00 / 6.310 & 3.05 / 8.115 & 4.05 / 5.192 & 3.15 / 6.718 & 3.75 / 6.941 & 3.04 / 8.676 \\
+TwoStage-50/50 & 4.41 / 5.401 & 5.15 / 6.009 & 4.45 / 4.212 & 5.14 / 4.834 & 4.40 / 5.676 & 5.24 / 6.219 \\
+Order-EFT & 6.09 / 4.108 & 7.47 / 4.327 & 6.48 / 2.800 & 7.53 / 3.104 & 6.34 / 4.287 & 7.62 / 4.498 \\
+Assign-Local & 7.64 / 2.857 & 8.01 / 3.321 & 7.32 / 2.511 & 7.82 / 2.922 & 7.78 / 3.008 & 8.31 / 3.395 \\
+Matched-ILS & 4.04 / 5.959 & 3.59 / 7.632 & 4.23 / 4.659 & 4.02 / 6.009 & 4.26 / 6.286 & 3.69 / 7.925 \\
+MPQGA & 5.31 / 5.161 & 5.35 / 6.419 & 6.21 / 3.450 & 6.23 / 4.534 & 5.61 / 5.470 & 5.64 / 6.585 \\
+HGA-Ph2 & 5.44 / 4.901 & 5.28 / 6.081 & 6.85 / 3.426 & 7.20 / 4.137 & 5.78 / 5.291 & 5.49 / 6.476 \\
+BRKGA-EFT-LS & 7.66 / 4.008 & 7.36 / 4.993 & 7.09 / 3.796 & 6.60 / 4.724 & 7.11 / 4.811 & 6.72 / 6.054 \\
+VNS & 9.52 / 1.581 & 8.98 / 2.549 & 8.96 / 1.812 & 8.24 / 2.653 & 9.49 / 2.192 & 8.88 / 3.225 \\
+LNS & 10.12 / 1.388 & 10.39 / 1.615 & 8.78 / 2.339 & 9.08 / 2.635 & 9.69 / 1.973 & 10.09 / 2.324 \\
+RREGA & 10.76 / 0.659 & 10.63 / 1.199 & 10.66 / 0.828 & 10.37 / 1.303 & 10.86 / 0.746 & 10.73 / 1.322 \\
+\bottomrule
+\end{tabular}
+\end{table*}

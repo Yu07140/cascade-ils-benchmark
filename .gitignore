@@ -21,3 +21,6 @@ results/
 *.zip
 .DS_Store
 Thumbs.db
+
+/data/raw_wfinstances/
+/data/costed_graphs/

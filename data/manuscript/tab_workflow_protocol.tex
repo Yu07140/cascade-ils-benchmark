@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\caption{Benchmark inputs and independent schedule checks. All \VAudited{} schedules passed replay. The matrix tests reuse graphs from the scalar tests. Task counts exclude virtual entry and exit tasks. Each DAG contributes one input at each target CCR (0.5 and 5).}
+\label{tab:benchmark}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Scalar} & Matrix \\
+Metric & Dev. & Held-out & Pooled \\
+\midrule
+DAGs & 180 & 60 & 120 \\
+Inputs & 360 & 120 & 240 \\
+Tasks & 50--1397 & 50--1200 & 50--1322 \\
+Families / classes & 21 / 6 & 0 / 6 & 21 / 6 \\
+Starts & 4 & 4 & 1 \\
+Replay pass / total & 36,000 / 36,000 & 12,000 / 12,000 & 6,000 / 6,000 \\
+\bottomrule
+\end{tabular}
+\end{table}

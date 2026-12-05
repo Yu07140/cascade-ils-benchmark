@@ -1,0 +1,10 @@
+{
+  "blocks": 268,
+  "calls": 2680,
+  "statuses": {
+    "ok": 2680
+  },
+  "replay_passed": 2680,
+  "journal_sha256": "38d056d37c0e1d84e322e8371b2e03a9a73749e219ec4ef3893ae1f8218a034f",
+  "elapsed_seconds": 475.7286788999918
+}

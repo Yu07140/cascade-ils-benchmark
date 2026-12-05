@@ -1,0 +1,23 @@
+\begin{table*}[!tp]
+\centering
+\caption{CascadeILS on the scalar panel. Static ratio is mean $S_0$/HEFT. The HEFT and $S_0$ columns report mean savings (\%) on the two scales. $\Delta$start compares the same arm with its HEFT-start result in HEFT pp. Paired gains against Matched-ILS are in $S_0$ pp. Both PEFT intervals at the longer budget include zero.}
+\label{tab:multistart}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}llrrrrrrrrrrr@{}}
+\toprule
+ &  &  & \multicolumn{4}{c}{100 ms} & \multicolumn{4}{c}{500 ms} & \multicolumn{2}{c}{vs. Matched-ILS [95\% CI]} \\
+Pool & Start & Static ratio & Rank & HEFT \% & $S_0$ \% & $\Delta$start & Rank & HEFT \% & $S_0$ \% & $\Delta$start & 100 ms & 500 ms \\
+\midrule
+Dev. & HEFT & 1.000 & 3.01 & 6.888 & 6.888 & +0.000 & 2.73 & 8.365 & 8.365 & +0.000 & +0.929 [+0.698, +1.171] & +0.733 [+0.502, +0.973] \\
+Dev. & PEFT & 1.029 & 3.55 & 6.397 & 8.801 & -0.491 & 3.27 & 7.998 & 10.340 & -0.367 & +0.383 [+0.221, +0.555] & +0.152 [-0.017, +0.326] \\
+Dev. & IPPTS & 1.426 & 3.45 & 5.808 & 30.026 & -1.079 & 2.99 & 7.643 & 31.335 & -0.722 & +0.541 [+0.316, +0.741] & +0.482 [+0.341, +0.630] \\
+Dev. & MPEFT & 1.011 & 3.21 & 7.499 & 8.240 & +0.611 & 2.96 & 8.945 & 9.650 & +0.580 & +0.754 [+0.583, +0.931] & +0.478 [+0.280, +0.689] \\
+\addlinespace
+Held-out & HEFT & 1.000 & 2.91 & 5.956 & 5.956 & +0.000 & 2.62 & 7.336 & 7.336 & +0.000 & +1.296 [+0.827, +1.832] & +1.327 [+0.830, +1.864] \\
+Held-out & PEFT & 1.009 & 3.66 & 5.914 & 6.516 & -0.042 & 3.33 & 7.255 & 7.804 & -0.081 & +0.307 [+0.088, +0.542] & +0.188 [-0.022, +0.400] \\
+Held-out & IPPTS & 1.388 & 3.36 & 4.929 & 26.597 & -1.027 & 2.76 & 6.481 & 27.624 & -0.855 & +0.452 [+0.164, +0.783] & +0.426 [+0.223, +0.631] \\
+Held-out & MPEFT & 0.995 & 3.29 & 6.557 & 5.946 & +0.601 & 3.08 & 7.740 & 7.102 & +0.404 & +0.621 [+0.414, +0.854] & +0.468 [+0.235, +0.730] \\
+\bottomrule
+\end{tabular}
+\end{table*}

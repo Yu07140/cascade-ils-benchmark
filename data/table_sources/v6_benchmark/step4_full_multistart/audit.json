@@ -1,0 +1,53 @@
+{
+  "audited": 54000,
+  "iter_calls": 51840,
+  "static_calls": 2160,
+  "hard_timeouts": 5,
+  "hard_timeouts_by_arm": [
+    {
+      "panel": "scalar",
+      "start": "HEFT",
+      "arm": "MPQGA",
+      "budget_ms": 100,
+      "count": 1
+    },
+    {
+      "panel": "scalar",
+      "start": "HEFT",
+      "arm": "Matched-ILS",
+      "budget_ms": 500,
+      "count": 1
+    },
+    {
+      "panel": "scalar",
+      "start": "IPPTS",
+      "arm": "v6-CascadeILS",
+      "budget_ms": 100,
+      "count": 1
+    },
+    {
+      "panel": "scalar",
+      "start": "PEFT",
+      "arm": "TwoStage-50/50",
+      "budget_ms": 100,
+      "count": 1
+    },
+    {
+      "panel": "scalar",
+      "start": "PEFT",
+      "arm": "v6-OrderLocalILS",
+      "budget_ms": 100,
+      "count": 1
+    }
+  ],
+  "sum_instance_wall_seconds": 12856.825319400246,
+  "independent_replay_wall_seconds": 425.3205780999997,
+  "journals": {
+    "scalar_HEFT.jsonl": "540901ceeda5a1edd1d97b74c6c72737aeaaa13c1dd5750ec255d8f0899120c3",
+    "scalar_PEFT.jsonl": "59766d6e9f7666f1e5bf3989585d7f9ffa1b154af915aeacdf254ef2b1b72d9a",
+    "scalar_IPPTS.jsonl": "d29a74a0f24a17e4351f377d02a017fb244b9fd4d96ef70cf660971d1098c4b8",
+    "scalar_MPEFT.jsonl": "8364a9126a1b0bd8f4ec8d8e1b7ff0cee8cbb05c86c571fee2d88a771a4e8781",
+    "matrix_HEFT.jsonl": "967bcd3b11a9a3bc36be8e69e3c551a6eae48434ce22dc1f3a56d7737f1439dc"
+  },
+  "protocol_sha256": "78d9363098c56f8050cfc4d1c70a6be8acae8f35b39b57f41a5c3f40a3cf7a45"
+}

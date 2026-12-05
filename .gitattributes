@@ -1,1 +1,3 @@
 dags/**/*.json -text
+data/table_sources/** -text
+data/exact/*.json -text

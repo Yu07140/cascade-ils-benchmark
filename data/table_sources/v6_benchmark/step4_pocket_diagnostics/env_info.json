@@ -1,0 +1,26 @@
+{
+  "cpu": [
+    {
+      "Name": "Intel(R) Core(TM) Ultra 9 285H",
+      "NumberOfCores": 16,
+      "NumberOfLogicalProcessors": 16
+    }
+  ],
+  "os": {
+    "Caption": "Microsoft Windows 11 家庭版 中文版",
+    "Version": "10.0.26200",
+    "BuildNumber": "26200"
+  },
+  "memory_bytes": 33752997888,
+  "compiler": {
+    "path": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+    "id": "MSVC",
+    "version": "19.44.35228.0",
+    "architecture": "x64",
+    "sha256": "88c8344236a27a6e727e0a8edc49aaa2690bdc7a9464b9d18cc7abe70a9f1c0d"
+  },
+  "release_flags": "/O2 /Ob2 /DNDEBUG",
+  "standard": "C++17",
+  "frozen_dll_sha256": "904c3bff322c96adf3c72e01249543984246c8a166ce5ed75e9c7fb89ef3af80",
+  "instrumented_dll_sha256": "6734e1f223238405365d8e6ca8b3448732ca345cbdce559f5a7b270c616a972e"
+}

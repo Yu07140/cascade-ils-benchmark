@@ -1,0 +1,31 @@
+{
+  "phase": "exact",
+  "seeds": [
+    1
+  ],
+  "arms": [
+    "v6-CascadeILS",
+    "v6-OrderLocalILS",
+    "Matched-ILS",
+    "Order-EFT",
+    "Assign-Local"
+  ],
+  "budgets": [
+    100,
+    500
+  ],
+  "reserve_ms": 5,
+  "native_sha256": "904c3bff322c96adf3c72e01249543984246c8a166ce5ed75e9c7fb89ef3af80",
+  "sources": {
+    "protocol.json": "78d9363098c56f8050cfc4d1c70a6be8acae8f35b39b57f41a5c3f40a3cf7a45",
+    "build_manifest.json": "4732004a0d24c4a9cd9b87f047cc056da291a87b415cafe18199b8bd60fcfa86",
+    "g16_r2_manifest.json": "07133c04a74986cd45ee6498800f66e0586cb4044b867efa5973668c997f9f84",
+    "g16_r2_gaps.jsonl": "f250d01d2c7b4733e2791ca897ea9c2cf71bce1fcea86bc6aee59973b90f3fb8",
+    "g12_manifest.py": "bf096f1a72bb3051315ed18a14bb53245661424565479be6c542c24ea45f64f0",
+    "real_certificates.json": "20f0989ea6600ce661d0cfe8e70e0323a133f74038b144be72f96904332cd2a2",
+    "codex_g12_night_validation.jsonl": "7aafdd93c80903f1c4d87b511758f1aec01e9bc7c93fd2a61838dddf51ba0f3b",
+    "codex_g12_night_validation_retries.jsonl": "6af27528dccd4ec2460e2d1954b1f550f60d90e8ccb3c63884e54fd4af28202b"
+  },
+  "order": "Serial. Shuffle all arms/budgets within each input/seed block.",
+  "timeout": "Revert to the audited archived HEFT start."
+}

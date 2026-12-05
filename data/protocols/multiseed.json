@@ -1,0 +1,31 @@
+{
+  "phase": "multiseed",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "arms": [
+    "v6-CascadeILS",
+    "v6-OrderLocalILS",
+    "Matched-ILS",
+    "HGA-Ph2",
+    "BRKGA-EFT-LS"
+  ],
+  "budgets": [
+    100,
+    500
+  ],
+  "reserve_ms": 5,
+  "native_sha256": "904c3bff322c96adf3c72e01249543984246c8a166ce5ed75e9c7fb89ef3af80",
+  "sources": {
+    "protocol.json": "78d9363098c56f8050cfc4d1c70a6be8acae8f35b39b57f41a5c3f40a3cf7a45",
+    "build_manifest.json": "4732004a0d24c4a9cd9b87f047cc056da291a87b415cafe18199b8bd60fcfa86",
+    "scalar_HEFT.jsonl": "540901ceeda5a1edd1d97b74c6c72737aeaaa13c1dd5750ec255d8f0899120c3",
+    "matrix_HEFT.jsonl": "967bcd3b11a9a3bc36be8e69e3c551a6eae48434ce22dc1f3a56d7737f1439dc"
+  },
+  "order": "Serial. Shuffle all arms/budgets within each input/seed block.",
+  "timeout": "Revert to the audited archived HEFT start."
+}

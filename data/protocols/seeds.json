@@ -1,0 +1,19 @@
+{
+  "synthetic_topology_seed": 620261129,
+  "cost_seed": 62220261129,
+  "matrix_selection_seed": 63320261129,
+  "topology_bootstrap": {
+    "seed": 7318020261129,
+    "draws": 10000,
+    "resampling": "paired topology blocks"
+  },
+  "repeated_search_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "search_seed_rule": "cost_seed + 1000 * seed_index + index of CCR in the protocol",
+  "step4_lane_shuffle_offset": 71
+}
